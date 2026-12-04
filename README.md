@@ -4,6 +4,8 @@
 <h3 align="center">A FullStack developer(Backend Heavy) | Open to collaborate | Open to work</h3>
 
 - 😄 Pronouns: He/Him
+
+- 💼 Portfolio: https://davik4life.github.io/
     
 - 👨‍💻 Currently building [https://www.planmotive.com](https://www.planmotive.com) A Life Management App that helps you plan your life, goals and finances.
   
@@ -11,7 +13,15 @@
 
 - 📝 I regularly write articles on [Hashnode](https://webdevnote.hashnode.dev/)
 
-- 💬 Ask me about **Python, JavaScript, Pydantic, Celery, WordPress, and General Programming Topics, I just may learn from you aswell.**
+- 💬 Ask me about **Python, JavaScript, NodeJS, Pydantic, Celery, and General Programming Topics, I just may learn from you aswell.**
+
+
+### 🏅 Badges
+<a href="https://badges.layer5.io/">
+  <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Meshery Design Pioneer badge" width="120">
+</a>
+
+Earned **Design Pioneer** by creating my first cloud native design in [Meshery Playground](https://playground.meshery.io).
 
 
 <h3 align="left">Languages and Tools:</h3>
