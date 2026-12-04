@@ -21,6 +21,8 @@
   <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Meshery Design Pioneer badge" width="120">
 </a>
 
+[![CNCF Landscape](https://img.shields.io/badge/CNCF%20Landscape-5699C6)](https://landscape.cncf.io/?item=provisioning--automation-configuration--meshery)
+
 Earned **Design Pioneer** by creating my first cloud native design in [Meshery Playground](https://playground.meshery.io).
 
 
